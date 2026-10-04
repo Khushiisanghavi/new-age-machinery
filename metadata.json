@@ -1,0 +1,6 @@
+{
+  "name": "New Age Machinery | Industrial Machine Tools & Machinery",
+  "description": "Industrial machinery and machine tools catalogue for precision machining, metal fabrication, cutting, drilling, grinding, pressing, and laser processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
