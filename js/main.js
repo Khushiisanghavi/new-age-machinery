@@ -150,8 +150,15 @@ function bindCompanyConfig() {
   document.querySelectorAll("[data-company-description]").forEach((el) => {
     el.textContent = COMPANY.shortDescription || "[COMPANY DESCRIPTION]";
   });
+  document.querySelectorAll("[data-company-address]").forEach((el) => {
+    el.textContent = COMPANY.address || "[OFFICE ADDRESS]";
+  });
 
   // Href bindings
+  document.querySelectorAll("[data-map-link]").forEach((el) => {
+    const url = typeof getMapUrl === "function" ? getMapUrl() : (COMPANY.mapUrl || "https://maps.app.goo.gl/UD8madzcpfNTN19G8");
+    el.setAttribute("href", url);
+  });
   document.querySelectorAll("[data-whatsapp-link]").forEach((el) => {
     const customMsg = el.getAttribute("data-whatsapp-msg") || "";
     el.setAttribute("href", getWhatsAppUrl(customMsg));

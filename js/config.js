@@ -16,6 +16,8 @@ const COMPANY = {
   phone: "9322231417",
   whatsapp: "9322231417",
   email: "newagemachinery@gmail.com",
+  address: "Shop No.2, Patel heritage, Near Platinum Hospital, Range Office, Vasai East, Palghar - 401208. Maharashtra, India.",
+  mapUrl: "https://maps.app.goo.gl/UD8madzcpfNTN19G8",
   linkedin: "https://www.linkedin.com/in/jignesh-sanghavi",
   instagram: "https://www.instagram.com/newagemachinery?stkn=bXNlcXQzaGRxa3y3",
   facebook: "https://www.facebook.com/share/1DiNsrmSy/",
@@ -23,6 +25,14 @@ const COMPANY = {
   // When left empty, the contact form validates input and offers a direct mailto / WhatsApp dispatch.
   formEndpoint: ""
 };
+
+function getAddress() {
+  return COMPANY.address || "";
+}
+
+function getMapUrl() {
+  return COMPANY.mapUrl || "https://maps.app.goo.gl/UD8madzcpfNTN19G8";
+}
 
 /**
  * Helper utilities for generating safe contact & social URLs from COMPANY config

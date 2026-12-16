@@ -53,13 +53,15 @@ const COMPANY = {
   name: "New Age Machinery",
   domain: "https://www.newagemachinery.in",
   tagline: "Your Partner in Production",
-  shortDescription: "Your updated company description here...",
+  shortDescription: "Supplier of precision industrial machinery...",
   phone: "9322231417",
   whatsapp: "9322231417",
   email: "newagemachinery@gmail.com",
-  linkedin: "https://www.linkedin.com/company/new-age-machinery",
-  instagram: "https://www.instagram.com/newagemachinery",
-  facebook: "https://www.facebook.com/newagemachinery",
+  address: "Shop No.2, Patel heritage, Near Platinum Hospital, Range Office, Vasai East, Palghar - 401208. Maharashtra, India.",
+  mapUrl: "https://maps.app.goo.gl/UD8madzcpfNTN19G8",
+  linkedin: "https://www.linkedin.com/in/jignesh-sanghavi",
+  instagram: "https://www.instagram.com/newagemachinery?stkn=bXNlcXQzaGRxa3y3",
+  facebook: "https://www.facebook.com/share/1DiNsrmSy/",
   formEndpoint: "" // Optional Formspree or Web3Forms URL
 };
 ```
